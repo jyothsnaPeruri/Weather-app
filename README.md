@@ -3,10 +3,7 @@
 A real-time weather dashboard built with vanilla JavaScript, HTML5, and CSS3 using the OpenWeatherMap API.
 
 ## 🔗 Live Demo
-[View Live App](https://your-netlify-url.netlify.app)
-
-## 📸 Preview
-![WeatherLens Preview](preview.png)
+[View Live App]https://jyothsnaperuri-weather-app.netlify.app/
 
 ## ✨ Features
 - 🔍 Search any city worldwide
